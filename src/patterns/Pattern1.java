@@ -1,3 +1,5 @@
+package patterns;
+
 import java.util.Scanner;
 public class Pattern1 {
     static void main(String[] args) {
